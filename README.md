@@ -24,3 +24,6 @@
 - **No stock material:** no kibble grumble, no walkies pun, no squirrel.
   The laugh lands early, on "smelling like a stranger," and the ankle
   rub pays it off.
+- **Why 2 stars, not 1:** one star would mean she wants out, but the
+  low rating sits in tension with "Would rebook" — the second star is
+  the loyalty she cannot quite bring herself to withhold.
